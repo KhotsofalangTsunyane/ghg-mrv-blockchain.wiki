@@ -4,8 +4,9 @@
 
 This diagram shows the complete architecture of our MRV system - like a blueprint of how everything connects.
 
-![System Architecture](https://github.com/KhotsofalangTsunyane/mrv-project/blob/master/mrv_system_architecture_v2.png
+![System Architecture](https://github.com/KhotsofalangTsunyane/ghg-mrv-blockchain/blob/main/diagrams/1-architecture-diagram.png
 )
+
 
 *Figure 2: Complete system architecture diagram*
 
